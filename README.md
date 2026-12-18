@@ -1,10 +1,8 @@
-<div align="center">
-
 # 🧭 DataPilot AI
 
-### Turn Your Data Into Decisions.
+> **⚠️ Work in progress:** DataPilot AI is an unfinished prototype under active development. Features described below are planned or partially implemented and the project is not production-ready.
 
-AI-powered business intelligence SaaS platform that transforms raw Excel/CSV data into actionable insights, interactive dashboards, forecasts, and executive reports.
+Prototype AI-powered business intelligence platform that aims to transform raw Excel/CSV data into actionable insights, interactive dashboards, forecasts, and executive reports.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
@@ -17,7 +15,7 @@ AI-powered business intelligence SaaS platform that transforms raw Excel/CSV dat
 
 ## 📋 Overview
 
-DataPilot AI is a production-grade SaaS platform that allows users and companies to:
+DataPilot AI is a prototype that aims to allow users and companies to:
 
 - **Upload** Excel/CSV datasets
 - **Clean** data automatically with transparent change logs
